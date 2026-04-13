@@ -87,7 +87,7 @@ dev = [
     "ruff>=0.3",
     "mypy>=1.8",
     "mkdocs-material>=9.5",
-    "mkdocstrings[python]>=0.24",
+    "mkdocstrings[python]>=1.0.3",
 ]
 
 # Install everything
