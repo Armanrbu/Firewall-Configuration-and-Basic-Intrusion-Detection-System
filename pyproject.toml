@@ -64,7 +64,7 @@ api = [
     "fastapi>=0.100.0",
     "uvicorn[standard]>=0.23.0",
     "pydantic>=2.0.0",
-    "websockets>=11.0.0",
+    "websockets>=16.0",
 ]
 
 # Typer CLI (also needs rich, already in core deps)
